@@ -1,0 +1,12 @@
+[
+  {
+    "context": "There are three houses painted in different colors: blue, red and green. 1. TEA is drunk in the RED house. 2. The CUBAN drinks MILK. 3. The SWISS lives in the first house on the left. 4. The GREEK lives in a house to the right of the CUBAN. 5. BEERS are drunk in a house to the right of the FOX’s owner. 6. The DOG’s owner lives to the left of the house where the GREEK lives. 7. The ZEBRA’s owner lives in the BLUE house.",
+    "question": "What nationality is the zebra’s owner?",
+    "options": [
+        "A) The zebra’s owner is Cuban.",
+        "B) The zebra’s owner is Swiss.",
+        "C) The zebra’s owner is Greek."
+    ],
+    "answer": ""
+  }
+]
