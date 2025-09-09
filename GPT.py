@@ -27,11 +27,6 @@ class GPTFactory:
             if _ != 0:
                 time.sleep(15)
             completion_content= chat_completion_request(self.openai_key, self.conversation_history, self.model, **gpt_args)
-            # print("##### Conversation history")
-            # for i, msg in enumerate(self.conversation_history):
-            #     role = msg['role']
-            #     content = msg['content'][:30].replace('\n', ' ')  # First 30 chars with newlines removed
-            #     print(f"{i+1}. {role}: {content}...")
             
             try:
                 self.conversation_history.append({"role": "assistant", "content": completion_content})
@@ -53,8 +48,7 @@ def chat_completion_request(key, messages, model, **args):
             presence_penalty=0,
             **args
         )
-        #output_tokens = response.usage.completion_tokens
-        #print(f"Number of tokens in the output: {output_tokens}")
+
         return response.choices[0].message.content
                    
     except Exception as e:
