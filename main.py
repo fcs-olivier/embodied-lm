@@ -209,9 +209,6 @@ def process_single_scenario(gpt_interface, scenario, idx, dataset_name, output_f
 
 
 def main():
-    # be default, zebra_puzzle tested
-    
-
     # Parse command line arguments
     cli_args = parse_arguments()
     dataset_name = cli_args.dataset
